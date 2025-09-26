@@ -1,0 +1,11 @@
+body{
+background-color: rgb(255, 255, 255);
+
+}
+button{
+    color: #000;
+}
+button:hover{
+    color: aqua;
+    background-color: red;
+}
